@@ -1126,6 +1126,7 @@
 | yyrouter.cc | [yyrouter.cc](https://yyrouter.cc/) |
 | yysc.top | [yysc.top](https://yysc.top/) |
 | yzstudio.vip | [yzstudio.vip](https://yzstudio.vip/) |
+| yzware.com | [yzware.com](https://yzware.com/) |
 | Z0oAPI | [z0000api.site](https://z0000api.site/) |
 | 赞AI | [api.seanzan.com](https://api.seanzan.com/) |
 | 造物API | [api.zaowulab.top](https://api.zaowulab.top/) |

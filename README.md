@@ -52,6 +52,7 @@ The directory is sorted by site name.
 | Token115 | [openkodo.dev](https://openkodo.dev/) | 2026-11-17 |
 | cloudxin | [cloudxinapi.com](https://cloudxinapi.com/) | 2026-11-16 |
 | NiceAI | [niceai.dev](https://niceai.dev/) | 2026-11-15 |
+| yzware.com | [yzware.com](https://yzware.com/) | 2026-11-14 |
 | 天枢 | [api.tianshu.surf](https://api.tianshu.surf/) | 2026-11-13 |
 | ycore-api | [sub.nyoru.com](https://sub.nyoru.com/) | 2026-11-13 |
 | TokenMilo | [tokenmilo.com](https://tokenmilo.com/) | 2026-11-12 |

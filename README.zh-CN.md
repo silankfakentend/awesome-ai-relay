@@ -43,6 +43,12 @@ OpenAI / Anthropic，或者想找更便宜的同类渠道时用的就是这些�
 - 已移除的条目保存在
   [`data/removed.md`](data/removed.md)，带日期。
 
+## 近期上线
+
+| 站点 | 官网 | 注册日期 |
+| --- | --- | --- |
+| yzware.com | [yzware.com](https://yzware.com/) | 2026-11-14 |
+
 ## 免责声明
 
 收录不代表认可或背书。中转服务存在关停和数据泄露风险；建议小额充值，随用随充。
