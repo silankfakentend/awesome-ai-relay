@@ -314,6 +314,7 @@
 | ai-pocket                                                      | [ai-pocket.xyz](https://ai-pocket.xyz/)                                     |
 | aipool.me                                                      | [aipool.me](https://aipool.me/)                                             |
 | aiport.systems                                                 | [aiport.systems](https://aiport.systems/)                                   |
+| AI Panel                                                       | [ai.dtok.io](https://ai.dtok.io/)                                           |
 | AI Power Grid                                                  | [api.aipowergrid.io](https://api.aipowergrid.io/)                           |
 | AI Prime Tech                                                  | [aiprimetech.io](https://aiprimetech.io/)                                   |
 | ai.prism.uno                                                   | [ai.prism.uno](https://ai.prism.uno/)                                       |
