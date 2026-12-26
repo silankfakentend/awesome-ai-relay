@@ -33,6 +33,16 @@ OpenAI / Anthropic，或者想找更便宜的同类渠道时用的就是这些�
 2. 有真正的 API 端点——兼容 OpenAI 的 `/v1/chat/completions`，或有明确文档的接口。
    只有网页版对话界面、纯镜像站的不算。
 
+## 提交前先搜索
+
+提交 Issue 或 PR 前，先在 GitHub 搜索官网域名和站名，避免重复收录。将下面的示例值
+替换成实际域名和站名，并在 GitHub 搜索结果中选择 **Code**：
+
+```text
+repo:silankfakentend/awesome-ai-relay "example.com"
+repo:silankfakentend/awesome-ai-relay "Example Provider"
+```
+
 ## 浏览站点目录
 
 目录按站点名称排序。

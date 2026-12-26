@@ -36,6 +36,17 @@ ratings invite endless debate. This list is a map, not a review site.
    `/v1/chat/completions` or documented explicitly. Services that only offer a
    web chat interface or act as mirror sites are excluded.
 
+## Check for Existing Entries
+
+Before opening an issue or pull request, search this repository for both the
+official website domain and the provider name to avoid duplicate entries. In
+GitHub search, replace the example values and select **Code**:
+
+```text
+repo:silankfakentend/awesome-ai-relay "example.com"
+repo:silankfakentend/awesome-ai-relay "Example Provider"
+```
+
 ## Browse Providers
 
 The directory is sorted by site name.
