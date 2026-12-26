@@ -1,0 +1,6 @@
+.DS_Store
+AGENTS.md
+node_modules/
+.env
+.env.*
+source.csv
