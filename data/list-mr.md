@@ -601,6 +601,7 @@
 | ppword | [ppword.cn](https://ppword.cn/) |
 | pqcode.one | [pqcode.one](https://pqcode.one/) |
 | PQH中转站 | [pqh.ai](https://pqh.ai/) |
+| Prinput | [prinput.top](https://prinput.top/) |
 | Prism | [prism.zdccnb.com](https://prism.zdccnb.com/) |
 | Prism API | [prismapi.site](https://prismapi.site/) |
 | Prismora | [prismora.fyi](https://prismora.fyi/) |
